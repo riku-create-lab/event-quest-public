@@ -1,33 +1,19 @@
 {
-  "updatedAt": "2026-11-06T17:00:03.119Z",
+  "updatedAt": "2026-11-13T17:00:01.773Z",
   "source": "https://game8.jp/mhwilds/674407",
   "quests": [
     {
-      "id": "q_b3857204c8",
-      "title": "生き誇れ、野生の仔",
+      "id": "q_3f8db8c586",
+      "title": "ババコンガ、垂涎のアレを好む",
       "monsters": [
-        "歴戦王アルシュベルド"
+        "ババコンガ"
       ],
-      "difficulty": 10,
+      "difficulty": 5,
       "rewards": [
-        "限定チャーム"
+        "ヨダレダケ"
       ],
-      "period": "10月28日(木)9:00〜11月11日(木)8:59",
-      "condition": "上位★10（HR100〜）",
-      "category": "active_limited"
-    },
-    {
-      "id": "q_d5d685f95f",
-      "title": "晩飯時のイグニッション",
-      "monsters": [
-        "ケマトリス"
-      ],
-      "difficulty": 4,
-      "rewards": [
-        "クナファチーズ"
-      ],
-      "period": "11月4日(水)9:00〜11月11日(水)8:59",
-      "condition": "上位★4（HR9〜）",
+      "period": "11月11日(水)9:00〜11月18日(水)8:59",
+      "condition": "上位★5（HR9〜）",
       "category": "active_limited"
     },
     {
@@ -1075,18 +1061,32 @@
       "category": "upcoming"
     },
     {
-      "id": "q_3f8db8c586",
-      "title": "ババコンガ、垂涎のアレを好む",
+      "id": "q_5bd3d14e29",
+      "title": "影蜘蛛、頂を歩く",
       "monsters": [
-        "ババコンガ"
+        "ネルスキュラ"
       ],
-      "difficulty": 5,
+      "difficulty": 4,
       "rewards": [
-        "ヨダレダケ"
+        "フワフワ卵"
       ],
-      "period": "11月11日(水)9:00〜11月18日(水)8:59",
-      "condition": "上位★5（HR9〜）",
+      "period": "11月25日(水)9:00〜12月2日(水)8:59",
+      "condition": "上位★4（HR9〜）",
       "category": "upcoming"
+    },
+    {
+      "id": "q_b3857204c8",
+      "title": "生き誇れ、野生の仔",
+      "monsters": [
+        "歴戦王アルシュベルド"
+      ],
+      "difficulty": 10,
+      "rewards": [
+        "限定チャーム"
+      ],
+      "period": "10月28日(木)9:00〜11月11日(木)8:59",
+      "condition": "上位★10（HR100〜）",
+      "category": "ended"
     },
     {
       "id": "q_de34d54aa9",
@@ -1174,20 +1174,6 @@
       "category": "ended"
     },
     {
-      "id": "q_5bd3d14e29",
-      "title": "影蜘蛛、頂を歩く",
-      "monsters": [
-        "ネルスキュラ"
-      ],
-      "difficulty": 4,
-      "rewards": [
-        "フワフワ卵"
-      ],
-      "period": "9月2日(水)9:00〜9月9日(水)8:59",
-      "condition": "上位★4（HR9〜）",
-      "category": "ended"
-    },
-    {
       "id": "q_05b15a6ef4",
       "title": "吹き荒べ、閃煌の嵐",
       "monsters": [
@@ -1227,6 +1213,20 @@
       ],
       "period": "5月13日(水)9:00〜5月27日(水)8:59",
       "condition": "上位★5（HR16〜）",
+      "category": "ended"
+    },
+    {
+      "id": "q_d5d685f95f",
+      "title": "晩飯時のイグニッション",
+      "monsters": [
+        "ケマトリス"
+      ],
+      "difficulty": 4,
+      "rewards": [
+        "クナファチーズ"
+      ],
+      "period": "11月4日(水)9:00〜11月11日(水)8:59",
+      "condition": "上位★4（HR9〜）",
       "category": "ended"
     }
   ]
