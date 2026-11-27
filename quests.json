@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-13T17:00:01.773Z",
+  "updatedAt": "2026-11-27T17:00:02.155Z",
   "source": "https://game8.jp/mhwilds/674407",
   "quests": [
     {
-      "id": "q_3f8db8c586",
-      "title": "ババコンガ、垂涎のアレを好む",
+      "id": "q_5bd3d14e29",
+      "title": "影蜘蛛、頂を歩く",
       "monsters": [
-        "ババコンガ"
+        "ネルスキュラ"
       ],
-      "difficulty": 5,
+      "difficulty": 4,
       "rewards": [
-        "ヨダレダケ"
+        "フワフワ卵"
       ],
-      "period": "11月11日(水)9:00〜11月18日(水)8:59",
-      "condition": "上位★5（HR9〜）",
+      "period": "11月25日(水)9:00〜12月2日(水)8:59",
+      "condition": "上位★4（HR9〜）",
       "category": "active_limited"
     },
     {
@@ -404,7 +404,7 @@
       "difficulty": 8,
       "rewards": [
         "武器「ねこ？ぱんち」",
-        "オトモ防具「」"
+        "オトモ防具「ぬすっと装束ネコαシリーズ」"
       ],
       "period": "2月18日(水)9:00〜",
       "condition": "上位★8（HR41〜）",
@@ -521,7 +521,7 @@
       "difficulty": 8,
       "rewards": [
         "防具「オリオンα」",
-        "オトモ防具「」"
+        "オトモ防具「スノーネコαシリーズ」"
       ],
       "period": "2月18日(水)9:00〜",
       "condition": "上位★8（HR41〜）",
@@ -1047,31 +1047,17 @@
       "category": "permanent"
     },
     {
-      "id": "q_afd37d4eea",
-      "title": "狂おしくもププロポル",
+      "id": "q_c8539706b0",
+      "title": "極熱重鎧グラビモス",
       "monsters": [
-        "ププロポル"
+        "歴戦グラビモス"
       ],
-      "difficulty": 4,
+      "difficulty": 6,
       "rewards": [
-        "マッドシュリンプ"
+        "各地の追加食材が集めやすい"
       ],
-      "period": "11月18日(水)9:00〜11月25日(水)8:59",
-      "condition": "上位★4（HR9〜）",
-      "category": "upcoming"
-    },
-    {
-      "id": "q_5bd3d14e29",
-      "title": "影蜘蛛、頂を歩く",
-      "monsters": [
-        "ネルスキュラ"
-      ],
-      "difficulty": 4,
-      "rewards": [
-        "フワフワ卵"
-      ],
-      "period": "11月25日(水)9:00〜12月2日(水)8:59",
-      "condition": "上位★4（HR9〜）",
+      "period": "12月2日(水)9:00〜1月13日(水)8:59",
+      "condition": "上位★6（HR31〜）",
       "category": "upcoming"
     },
     {
@@ -1174,6 +1160,20 @@
       "category": "ended"
     },
     {
+      "id": "q_afd37d4eea",
+      "title": "狂おしくもププロポル",
+      "monsters": [
+        "ププロポル"
+      ],
+      "difficulty": 4,
+      "rewards": [
+        "マッドシュリンプ"
+      ],
+      "period": "11月18日(水)9:00〜11月25日(水)8:59",
+      "condition": "上位★4（HR9〜）",
+      "category": "ended"
+    },
+    {
       "id": "q_05b15a6ef4",
       "title": "吹き荒べ、閃煌の嵐",
       "monsters": [
@@ -1188,20 +1188,6 @@
       "category": "ended"
     },
     {
-      "id": "q_c8539706b0",
-      "title": "極熱重鎧グラビモス",
-      "monsters": [
-        "歴戦グラビモス"
-      ],
-      "difficulty": 6,
-      "rewards": [
-        "各地の追加食材が集めやすい"
-      ],
-      "period": "9月16日(水)9:00〜11月4日(水)8:59",
-      "condition": "上位★6（HR31〜）",
-      "category": "ended"
-    },
-    {
       "id": "q_89d58a9764",
       "title": "竜谷の跡地のドシャグマ",
       "monsters": [
@@ -1213,6 +1199,20 @@
       ],
       "period": "5月13日(水)9:00〜5月27日(水)8:59",
       "condition": "上位★5（HR16〜）",
+      "category": "ended"
+    },
+    {
+      "id": "q_3f8db8c586",
+      "title": "ババコンガ、垂涎のアレを好む",
+      "monsters": [
+        "ババコンガ"
+      ],
+      "difficulty": 5,
+      "rewards": [
+        "ヨダレダケ"
+      ],
+      "period": "11月11日(水)9:00〜11月18日(水)8:59",
+      "condition": "上位★5（HR9〜）",
       "category": "ended"
     },
     {
