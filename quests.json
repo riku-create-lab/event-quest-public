@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-27T17:00:02.155Z",
+  "updatedAt": "2026-12-04T17:00:02.076Z",
   "source": "https://game8.jp/mhwilds/674407",
   "quests": [
     {
-      "id": "q_5bd3d14e29",
-      "title": "影蜘蛛、頂を歩く",
+      "id": "q_c8539706b0",
+      "title": "極熱重鎧グラビモス",
       "monsters": [
-        "ネルスキュラ"
+        "歴戦グラビモス"
       ],
-      "difficulty": 4,
+      "difficulty": 6,
       "rewards": [
-        "フワフワ卵"
+        "各地の追加食材が集めやすい"
       ],
-      "period": "11月25日(水)9:00〜12月2日(水)8:59",
-      "condition": "上位★4（HR9〜）",
+      "period": "12月2日(水)9:00〜1月13日(水)8:59",
+      "condition": "上位★6（HR31〜）",
       "category": "active_limited"
     },
     {
@@ -1047,20 +1047,6 @@
       "category": "permanent"
     },
     {
-      "id": "q_c8539706b0",
-      "title": "極熱重鎧グラビモス",
-      "monsters": [
-        "歴戦グラビモス"
-      ],
-      "difficulty": 6,
-      "rewards": [
-        "各地の追加食材が集めやすい"
-      ],
-      "period": "12月2日(水)9:00〜1月13日(水)8:59",
-      "condition": "上位★6（HR31〜）",
-      "category": "upcoming"
-    },
-    {
       "id": "q_b3857204c8",
       "title": "生き誇れ、野生の仔",
       "monsters": [
@@ -1170,6 +1156,20 @@
         "マッドシュリンプ"
       ],
       "period": "11月18日(水)9:00〜11月25日(水)8:59",
+      "condition": "上位★4（HR9〜）",
+      "category": "ended"
+    },
+    {
+      "id": "q_5bd3d14e29",
+      "title": "影蜘蛛、頂を歩く",
+      "monsters": [
+        "ネルスキュラ"
+      ],
+      "difficulty": 4,
+      "rewards": [
+        "フワフワ卵"
+      ],
+      "period": "11月25日(水)9:00〜12月2日(水)8:59",
       "condition": "上位★4（HR9〜）",
       "category": "ended"
     },
