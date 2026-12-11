@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:00:02.076Z",
+  "updatedAt": "2026-12-11T17:00:01.999Z",
   "source": "https://game8.jp/mhwilds/674407",
   "quests": [
     {
@@ -1047,6 +1047,20 @@
       "category": "permanent"
     },
     {
+      "id": "q_d51ded7fc7",
+      "title": "あわき朱華のうつろひ心",
+      "monsters": [
+        "タマミツネ"
+      ],
+      "difficulty": 5,
+      "rewards": [
+        "限定チャーム"
+      ],
+      "period": "12月23日(水)9:00〜1月6日(水)8:59",
+      "condition": "上位★5（HR21〜）",
+      "category": "upcoming"
+    },
+    {
       "id": "q_b3857204c8",
       "title": "生き誇れ、野生の仔",
       "monsters": [
@@ -1115,20 +1129,6 @@
       ],
       "period": "7月15日(水)9:00〜7月29日(水)8:59",
       "condition": "上位★8（HR50〜）",
-      "category": "ended"
-    },
-    {
-      "id": "q_d51ded7fc7",
-      "title": "あわき朱華のうつろひ心",
-      "monsters": [
-        "タマミツネ"
-      ],
-      "difficulty": 5,
-      "rewards": [
-        "限定チャーム"
-      ],
-      "period": "7月9日(水)9:00〜7月23日(水)8:59",
-      "condition": "上位★5（HR21〜）",
       "category": "ended"
     },
     {
